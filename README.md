@@ -40,6 +40,11 @@ Desarrollador apasionado por la intersección entre lo analógico y lo digital. 
 ## 🚀 Proyectos Destacados
 
 
+| Proyecto | Descripción | Stack |
+|----------|-------------|-------|
+| [**Gruby-Master**](https://github.com/StaticSaves/Gruby-Master) | Sitio estático en español para explorar comunidades de videojuegos, con galerías de imágenes y vista previa de aportes. Comunidades: Blasphemous, Celeste, Hyper Light Drifter, Katana ZERO, Moonlighter, Pizza Tower, Rain World, Shovel Knight y Stardew Valley. | HTML, CSS, JavaScript |
+| [**FritosShips**](https://github.com/StaticSaves/FritosShips) | Catálogo web adaptable para un negocio de comida rápida. Incluye portada, menú con filtros por categoría y pedido interactivo con cantidades y subtotal (demostración visual, sin pagos reales). | HTML, CSS, JavaScript |
+| [**cubecode**](https://github.com/StaticSaves/cubecode) | **DEADBOX**: aplicación de mensajería en tiempo real con interfaz industrial 8-bit. Cliente SPA, Express, Socket.IO y PostgreSQL. Cuentas solo con `@usuario` y contraseña. | Node.js, Express, Socket.IO, PostgreSQL, JWT |
 
 ## 📫 Conectemos
 
